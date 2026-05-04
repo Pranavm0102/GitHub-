@@ -1,0 +1,33 @@
+  1 try { . "c:\Users\prana\AppData\Local\Programs\Microsoft VS Co...
+   2 tesing.py                                                        
+   3 py testing.py                                                    
+   4 ls                                                               
+   5 ls -l                                                            
+   6 clear                                                            
+   7 rm testing.py                                                    
+   8 ls                                                               
+   9 git init                                                         
+  10 dir -a                                                           
+  11 ls -a                                                            
+  12 clear                                                            
+  13 git status                                                       
+  14 ls -a                                                            
+  15 git status                                                       
+  16 clear                                                            
+  17 git status                                                       
+  18 gi add testing.py                                                
+  19 git add testing.py                                               
+  20 git status                                                       
+  21 git rm --cached .\testing.py                                     
+  22 git status                                                       
+  23 git add.                                                         
+  24 git add .                                                        
+  25 git status                                                       
+  26 git commit -m "added testing files"                              
+  27  git config --global user.email "pranavmahajan0102.com"...       
+  28 git commit -m "added testing files"                              
+  29 rm testing.py                                                    
+  30 ls                                                               
+  31 git status                                                       
+  32 git restored testing.py                                          
+  33 git restore testing.py                                           

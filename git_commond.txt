@@ -19,7 +19,8 @@
   19 git add testing.py                                               
   20 git status                                                       
   21 git rm --cached .\testing.py                                     
-  22 git status                                                       
+  22 git status 
+this is new changes
   23 git add.                                                         
   24 git add .                                                        
   25 git status                                                       
